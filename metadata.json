@@ -1,0 +1,6 @@
+{
+  "name": "FAHEEM AI — فَهيم",
+  "description": "منصة تعلم ذكية مرنة تُدار بالمحتوى والوكلاء الذكيين — إدارة محتوى ديناميكية، وكلاء ذكاء اصطناعي منفصلو الصلاحيات، جدول أسبوعي، ومتابعة ولي الأمر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
